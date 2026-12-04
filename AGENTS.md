@@ -2,7 +2,7 @@
 
 Read `context-os.json`, then this repository's `SKILL.md` before writing in Fanhan's voice. Existing Skill sync, source and rights rules remain in force.
 
-- For talking-head video editing with static bilingual captions and a persistent title, route to `skills/fanhan-talking-head-edit/SKILL.md`. Deliver the three requested outputs and preserve an editable ChatCut version. Do not add caption animation or sound-effect production. Choose this branch by video deliverable, and the podcast branch by audio deliverable; pure editing does not need the writing corpus, private Context OS lookup or Humanizer rewriting.
+- For talking-head video editing with static bilingual captions and a persistent title, route to `skills/fanhan-talking-head-edit/SKILL.md`. Use Aliyun Bailian CLI for ASR and the local ffmpeg pipeline (ChatCut is retired), deliver the three requested outputs, and preserve reproducible local project assets. Do not add caption animation or sound-effect production. Choose this branch by video deliverable, and the podcast branch by audio deliverable; pure editing does not need the writing corpus, private Context OS lookup or Humanizer rewriting.
 
 - For podcast audio/video editing, shownotes or Feishu delivery, route through `SKILL.md` to `skills/podcast-editing-fanhan/SKILL.md`. Use the supplied recording and current ChatCut state; the writing corpus, private Context OS lookup and Humanizer rewriting are unnecessary for audio-only editing. Load writing context separately only when drafting new text. Reuse existing edited audio for writing or delivery requests; the child Skill defines the document layout and verification.
 
