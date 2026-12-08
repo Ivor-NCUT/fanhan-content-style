@@ -188,6 +188,34 @@
         "memory_source"
       ],
       "priority": "岗位 JD 同体裁优先示例"
+    },
+    {
+      "title": "大好机会 · 尽余欢期 · 播客转发文案",
+      "type": "播客转发文案 / 朋友圈·公众号·小红书上新短文",
+      "author": "泛函",
+      "source": "2026-12-08 用户消息中的终审转发文案（《大好机会》尽余欢期）",
+      "path": "examples/播客转发文案/大好机会-尽余欢期-用户定稿.md",
+      "sha256": "6a31e964c730585af2644c91af248f1094ca76983cf17d2dacd517156d75e1e0",
+      "uses": [
+        "style_reference",
+        "citation_material",
+        "memory_source"
+      ],
+      "priority": "播客转发文案同体裁优先示例"
+    },
+    {
+      "title": "大好机会 · Kin期 · 播客转发文案",
+      "type": "播客转发文案 / 朋友圈·公众号·小红书上新短文",
+      "author": "泛函",
+      "source": "2026-12-08 用户确认的较早转发文案写法（2026-12-04 亦用作《大好机会》Kin 期公众号文案）",
+      "path": "examples/播客转发文案/大好机会-Kin期-用户定稿.md",
+      "sha256": "622058d582d5e451ffc0cf0b1676c7187b6a61b63845da7110f773fbf0369bc4",
+      "uses": [
+        "style_reference",
+        "citation_material",
+        "memory_source"
+      ],
+      "priority": "播客转发文案配套参照（上期衔接与嘉宾履历数字）"
     }
   ]
 }
